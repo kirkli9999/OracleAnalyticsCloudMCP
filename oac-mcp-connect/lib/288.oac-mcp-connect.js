@@ -1,0 +1,6 @@
+#!/usr/bin/env node
+/*
+ * Copyright © 2025 Oracle and/or its affiliates.
+ */
+
+'use strict';exports['id']=0x120,exports['ids']=[0x120],exports['modules']={0xeb80:(_0x1a46cd,_0x14bd3b,_0x3fcb8c)=>{_0x3fcb8c['d'](_0x14bd3b,{'hideBin':()=>_0x1c0829['a']}),_0x3fcb8c(0xf78f);var _0x1c0829=_0x3fcb8c(0xf3e1);_0x3fcb8c(0x109ea),_0x3fcb8c(0x1153f);}};

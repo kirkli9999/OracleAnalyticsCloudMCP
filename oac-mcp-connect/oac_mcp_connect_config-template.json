@@ -1,0 +1,37 @@
+{
+  "mcpServers": [
+    {
+      "url": "https://my-oac-instance.example.com",
+      "default": true,
+      "tokenPath": "/path/to/token.json",
+      "serviceInstanceKey": "my-service-key",
+      "logdir": "/path/to/logs",
+      "insecure": false,
+      "headless": false,
+      "headers": [
+        "X-Custom-Header: value1",
+        "X-Another-Header: value2"
+      ]
+    },
+    {
+      "url": "https://dev-oac.example.com",
+      "basicAuth": "username:password",
+      "insecure": true,
+      "headless": true,
+      "logdir": "/var/log/oac-mcp"
+    },
+    {
+      "url": "https://test-oac.example.com",
+      "tokenPath": "/tmp/test-token.json",
+      "chromePath": "/usr/bin/google-chrome",
+      "serviceInstanceKey": "test-key"
+    },
+    {
+      "url": "https://prod-oac.example.com",
+      "useDownloadedChrome": true,
+      "headers": [
+        "Authorization: Bearer custom-token"
+      ]
+    }
+  ]
+}

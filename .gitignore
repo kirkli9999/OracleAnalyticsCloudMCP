@@ -1,0 +1,32 @@
+# ── 敏感資訊（絕對不可上傳）─────────────────────────
+.env
+*.env
+config.json
+**/config.json
+secrets.toml
+.streamlit/secrets.toml
+
+# ── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── Node.js ──────────────────────────────────────────
+node_modules/
+npm-debug.log*
+
+# ── OS ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
