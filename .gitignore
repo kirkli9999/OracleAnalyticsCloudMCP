@@ -30,3 +30,19 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+# --- secrets (never commit) ---
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+wallet/
+credentials*.json
+service-account*.json
+*secret*
+# --- deps / build / cache ---
+*.pyc
+.next/
+.cache/
+# --- bulk data (在 VM 備份裡，不進 git) ---
+storage/
